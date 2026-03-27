@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Example — CET138</title>
+
+  <!-- ===== CSS is written inside <style> tags in the <head> section ===== -->
+  <style>
+
+    /* ── 1. ELEMENT SELECTOR ─────────────────────────────────────────
+       Targets ALL <body> elements. Sets the default font and background. */
+    body {
+      font-family: Arial, sans-serif; /* Sets the font for the whole page */
+      background-color: #f0f4f8;      /* Light blue-grey background */
+      color: #333333;                 /* Dark grey text colour */
+      margin: 0;                      /* Removes default browser margin */
+      padding: 20px;                  /* Adds 20px space inside the body edge */
+    }
+
+    /* ── 2. ELEMENT SELECTOR — Headings ──────────────────────────── */
+    h1 {
+      color: #1a73e8;       /* Blue heading */
+      font-size: 2em;       /* 2x the base font size */
+      text-align: center;   /* Centres the heading */
+      text-transform: uppercase; /* Forces text to uppercase */
+      letter-spacing: 2px;  /* Adds space between letters */
+    }
+
+    h2 {
+      color: #444;
+      border-bottom: 2px solid #1a73e8; /* Adds a blue underline below h2 */
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    /* ── 3. CLASS SELECTOR ───────────────────────────────────────────
+       A class is reusable — apply with class="card" in HTML.
+       Classes start with a dot (.) in CSS. */
+    .card {
+      background-color: white;         /* White card background */
+      border: 1px solid #dde3ea;       /* Light grey border */
+      border-radius: 8px;              /* Rounded corners */
+      padding: 20px;                   /* Space inside the card */
+      margin-bottom: 20px;             /* Space below each card */
+
+      /* BOX SHADOW — creates a soft shadow effect */
+      box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ── 4. ID SELECTOR ──────────────────────────────────────────────
+       An ID is unique — only ONE element should have it.
+       IDs start with a hash (#) in CSS. */
+    #highlight-box {
+      background-color: #fff3cd;  /* Yellow highlight background */
+      border-left: 5px solid #ffc107; /* Bold yellow left border */
+      padding: 15px;
+      border-radius: 4px;
+    }
+
+    /* ── 5. THE BOX MODEL DEMO ───────────────────────────────────────
+       Every element has: content → padding → border → margin */
+    .box-model-demo {
+      width: 200px;           /* Width of the content area */
+      padding: 20px;          /* Space INSIDE the border */
+      border: 4px solid #1a73e8; /* Visible border */
+      margin: 20px auto;      /* Space OUTSIDE the border. auto centres it. */
+      background-color: #e8f0fe;
+      text-align: center;
+    }
+
+    /* ── 6. FLEXBOX LAYOUT ───────────────────────────────────────────
+       Flexbox lets us arrange items in a row or column easily. */
+    .flex-container {
+      display: flex;          /* Activates Flexbox */
+      justify-content: space-between; /* Spreads items across the row */
+      align-items: center;    /* Vertically centres items */
+      gap: 15px;              /* Gap between flex items */
+      flex-wrap: wrap;        /* Wraps to next line on small screens */
+    }
+
+    .flex-item {
+      background-color: #1a73e8;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      flex: 1;                /* Each item grows equally to fill available space */
+      text-align: center;
+      min-width: 100px;
+    }
+
+    /* ── 7. PSEUDO-CLASS — :hover ────────────────────────────────────
+       :hover applies styles when the user moves their mouse over an element. */
+    .flex-item:hover {
+      background-color: #1558b0; /* Darker blue on hover */
+      cursor: pointer;            /* Changes mouse cursor to a hand */
+      transform: scale(1.05);     /* Slightly enlarges the item */
+      transition: all 0.2s ease;  /* Smooth animation over 0.2 seconds */
+    }
+
+    /* ── 8. RESPONSIVE DESIGN — Media Query ─────────────────────────
+       @media rules apply styles only when a condition is met.
+       This rule activates when screen width is 600px or less. */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.4em; /* Smaller heading on mobile */
+      }
+
+      .flex-container {
+        flex-direction: column; /* Stack items vertically on small screens */
+      }
+    }
+
+    /* ── 9. COLOURS AND TYPOGRAPHY ──────────────────────────────────── */
+    .typography-demo p {
+      line-height: 1.8;         /* 1.8x the font size for line spacing */
+      font-size: 16px;
+    }
+
+    .text-large  { font-size: 1.5em; }
+    .text-bold   { font-weight: bold; }
+    .text-italic { font-style: italic; }
+    .text-red    { color: #e53935; }
+    .text-green  { color: #2e7d32; }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>CSS Demonstration</h1>
+  <p style="text-align:center; color:#666;">Inline style used here — style="" directly on an element</p>
+
+  <!-- CARD with CLASS selector -->
+  <div class="card">
+    <h2>1. Selectors and Properties</h2>
+    <p>This box uses the <strong>.card</strong> class. The class applies a white background, rounded corners, a border, and a shadow.</p>
+    <p>Below is the ID selector example:</p>
+
+    <!-- ID selector -->
+    <div id="highlight-box">
+      <strong>ID Selector (#highlight-box):</strong> This yellow box has a unique ID. Use IDs for unique, one-off elements on a page.
+    </div>
+  </div>
+
+  <!-- BOX MODEL DEMO -->
+  <div class="card">
+    <h2>2. The CSS Box Model</h2>
+    <p>Every element is a box: <strong>content → padding → border → margin</strong></p>
+    <div class="box-model-demo">
+      I am the content.<br>
+      Padding = 20px<br>
+      Border = 4px blue<br>
+      Margin = 20px (auto centred)
+    </div>
+  </div>
+
+  <!-- FLEXBOX DEMO -->
+  <div class="card">
+    <h2>3. Flexbox Layout</h2>
+    <p>Hover over the boxes below to see the :hover pseudo-class in action.</p>
+    <div class="flex-container">
+      <div class="flex-item">HTML</div>
+      <div class="flex-item">CSS</div>
+      <div class="flex-item">JavaScript</div>
+      <div class="flex-item">Bootstrap</div>
+    </div>
+  </div>
+
+  <!-- TYPOGRAPHY DEMO -->
+  <div class="card typography-demo">
+    <h2>4. Typography &amp; Colours</h2>
+    <p>
+      <span class="text-large">Large text</span> &nbsp;
+      <span class="text-bold">Bold text</span> &nbsp;
+      <span class="text-italic">Italic text</span> &nbsp;
+      <span class="text-red">Red text</span> &nbsp;
+      <span class="text-green">Green text</span>
+    </p>
+    <p>Line height is set to 1.8, making this paragraph easier to read with comfortable spacing between lines. Good typography improves readability and user experience.</p>
+  </div>
+
+  <footer style="text-align:center; color:#999; margin-top:20px; font-size:0.9em;">
+    Created by Kushal Kadel for CET138 Full Stack Development. Built as a simple CSS practice example.
+  </footer>
+
+</body>
+</html>

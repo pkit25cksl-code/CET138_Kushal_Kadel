@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Example — CET138</title>
+
+  <!-- ===== Bootstrap 5 CSS CDN Link =====
+       This single line loads all Bootstrap styles.
+       No installation needed — it is loaded from the internet. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+  <!-- bg-light = Bootstrap utility class for a light grey background -->
+
+  <!-- ===== NAVBAR =====
+       Bootstrap navbar with responsive hamburger menu on mobile.
+       navbar-expand-lg: collapses to a hamburger below "lg" (992px) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand fw-bold" href="#">CET138 Portfolio</a>
+
+      <!-- Hamburger button — only visible on small screens -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links — collapse on small screens -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto"> <!-- ms-auto = margin-start: auto (pushes links right) -->
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div class="container my-4">
+    <!-- container: centres content with max-width and padding -->
+    <!-- my-4: margin on y-axis (top + bottom) = 4 units (1.5rem) -->
+
+    <h1 class="text-center text-primary mb-4">Bootstrap 5 Components Demo</h1>
+
+    <!-- ===== THE GRID SYSTEM =====
+         Bootstrap divides each row into 12 columns.
+         col-md-4 = occupy 4/12 = 1/3 of the row on medium+ screens.
+         On smaller screens, they stack vertically (full width). -->
+    <h2 class="mb-3">1. Grid System (12 Columns)</h2>
+
+    <div class="row g-3 mb-5">
+      <!-- g-3 = gutter (gap) between columns -->
+
+      <div class="col-md-4">
+        <!-- ===== CARD COMPONENT =====
+             A Bootstrap card groups related content with a border and shadow. -->
+        <div class="card h-100 shadow-sm">
+          <!-- h-100 = height 100% (equal card heights). shadow-sm = small shadow. -->
+          <div class="card-body">
+            <h5 class="card-title text-primary">HTML</h5>
+            <p class="card-text">The structure of every web page. Defines content using tags like headings, paragraphs, images, and links.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+            <!-- btn = button. btn-outline-primary = blue outline style. btn-sm = small size. -->
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success">CSS</h5>
+            <p class="card-text">Controls the visual appearance of HTML elements — colours, fonts, layouts, and responsive design.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-warning">JavaScript</h5>
+            <p class="card-text">Makes web pages interactive and dynamic. Responds to user events and can update content without reloading.</p>
+            <a href="#" class="btn btn-outline-warning btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== BUTTONS =====
+         Bootstrap provides many button variants using colour classes. -->
+    <h2 class="mb-3">2. Buttons</h2>
+    <div class="mb-5">
+      <button class="btn btn-primary me-2">Primary</button>       <!-- Blue -->
+      <button class="btn btn-secondary me-2">Secondary</button>   <!-- Grey -->
+      <button class="btn btn-success me-2">Success</button>       <!-- Green -->
+      <button class="btn btn-danger me-2">Danger</button>         <!-- Red -->
+      <button class="btn btn-warning me-2">Warning</button>       <!-- Yellow -->
+      <button class="btn btn-info me-2">Info</button>             <!-- Teal -->
+      <button class="btn btn-outline-dark me-2">Outline</button>  <!-- Outline style -->
+    </div>
+
+    <!-- ===== ALERTS =====
+         Bootstrap alert boxes for showing messages to the user. -->
+    <h2 class="mb-3">3. Alert Messages</h2>
+    <div class="mb-5">
+      <div class="alert alert-success" role="alert">
+        <strong>Success!</strong> Your form has been submitted successfully.
+      </div>
+      <div class="alert alert-warning" role="alert">
+        <strong>Warning!</strong> Please check your input before continuing.
+      </div>
+      <div class="alert alert-danger" role="alert">
+        <strong>Error!</strong> Something went wrong. Please try again.
+      </div>
+    </div>
+
+    <!-- ===== FORM =====
+         Bootstrap styled form with validation-friendly layout. -->
+    <h2 class="mb-3">4. Form</h2>
+    <div class="card shadow-sm mb-5">
+      <div class="card-body">
+        <form>
+          <div class="row g-3">
+
+            <div class="col-md-6">
+              <label for="firstName" class="form-label">First Name</label>
+              <!-- form-control = Bootstrap class for styled text inputs -->
+              <input type="text" class="form-control" id="firstName" placeholder="John">
+            </div>
+
+            <div class="col-md-6">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input type="text" class="form-control" id="lastName" placeholder="Smith">
+            </div>
+
+            <div class="col-12">
+              <label for="emailAddress" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="emailAddress" placeholder="john@example.com">
+            </div>
+
+            <div class="col-12">
+              <label for="course" class="form-label">Select Your Course</label>
+              <select class="form-select" id="course">
+                <option selected>Choose a course...</option>
+                <option>Full Stack Development</option>
+                <option>Web Design</option>
+                <option>Computer Science</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">Submit Form</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ===== BADGE AND PROGRESS BAR ===== -->
+    <h2 class="mb-3">5. Badges &amp; Progress Bars</h2>
+    <div class="mb-5">
+      <p>
+        Skill Level:
+        <span class="badge bg-primary">HTML</span>
+        <span class="badge bg-success">CSS</span>
+        <span class="badge bg-warning text-dark">Bootstrap</span>
+        <span class="badge bg-danger">JavaScript</span>
+      </p>
+
+      <label class="form-label">HTML Progress</label>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-primary" style="width: 85%">85%</div>
+      </div>
+
+      <label class="form-label">CSS Progress</label>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-success" style="width: 70%">70%</div>
+      </div>
+
+      <label class="form-label">JavaScript Progress</label>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-warning" style="width: 55%">55%</div>
+      </div>
+    </div>
+
+    <!-- ===== MODAL =====
+         A modal is a popup dialogue box. Triggered by clicking the button below. -->
+    <h2 class="mb-3">6. Modal (Popup)</h2>
+    <button type="button" class="btn btn-primary mb-5"
+            data-bs-toggle="modal" data-bs-target="#demoModal">
+      Open Modal Popup
+    </button>
+
+    <!-- Modal HTML — hidden until triggered -->
+    <div class="modal fade" id="demoModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Bootstrap Modal Example</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            This is a Bootstrap modal dialogue box. It is shown on top of the page content
+            without navigating away from the page. Useful for confirmations, forms, and alerts.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save Changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+
+  <footer class="bg-primary text-white text-center py-3 mt-4">
+    <p class="mb-0">Created by Kushal Kadel for CET138 Full Stack Development. Built as a simple HTML practice example.</p>
+  </footer>
+
+  <!-- ===== Bootstrap 5 JavaScript CDN =====
+       Required for interactive components (Navbar hamburger, Modal, etc.) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

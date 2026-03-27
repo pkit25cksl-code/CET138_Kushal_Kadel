@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- The DOCTYPE declaration tells the browser this is an HTML5 document -->
+<html lang="en">
+
+<head>
+  <!-- The <head> section contains information ABOUT the page (not visible content) -->
+  <meta charset="UTF-8"> <!-- Sets the character encoding so special characters display correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on mobile -->
+  <title>HTML Example — CET138</title> <!-- The title shown in the browser tab -->
+</head>
+
+<body>
+  <!-- The <body> contains everything the user SEES on the page -->
+
+  <!-- ===== HEADINGS ===== -->
+  <!-- h1 is the main heading (most important), h6 is the smallest -->
+  <h1>Welcome to My HTML Example</h1>
+  <h2>This is a Sub-Heading (h2)</h2>
+  <h3>This is a Smaller Sub-Heading (h3)</h3>
+
+  <!-- ===== PARAGRAPH ===== -->
+  <!-- The <p> tag wraps a block of text -->
+  <p>
+    This is a paragraph of text. HTML stands for <strong>HyperText Markup Language</strong>.
+    It is used to create the <em>structure and content</em> of web pages.
+    <!-- <strong> makes text bold. <em> makes text italic. -->
+  </p>
+
+  <!-- ===== LINK ===== -->
+  <!-- The href attribute defines where the link goes -->
+  <!-- target="_blank" opens the link in a new tab -->
+  <p>
+    Visit <a href="https://www.w3schools.com" target="_blank">W3Schools</a> to learn more about HTML.
+  </p>
+
+  <!-- ===== IMAGE ===== -->
+  <!-- src = the image file path. alt = description for screen readers and if image fails to load. -->
+  <img src="https://i.pinimg.com/736x/41/ad/77/41ad77460f71f5a2ecff4687e0e52046.jpg" alt="A placeholder image showing 300 by 150 pixels" width="300">
+
+  <!-- ===== UNORDERED LIST (bullet points) ===== -->
+  <h2>My Favourite Programming Languages</h2>
+  <ul>
+    <li>HTML — for structure</li>   <!-- <li> = list item -->
+    <li>CSS — for styling</li>
+    <li>JavaScript — for interactivity</li>
+  </ul>
+
+  <!-- ===== ORDERED LIST (numbered) ===== -->
+  <h2>Steps to Build a Web Page</h2>
+  <ol>
+    <li>Write the HTML structure</li>
+    <li>Add CSS styles</li>
+    <li>Add JavaScript behaviour</li>
+  </ol>
+
+  <!-- ===== TABLE ===== -->
+  <h2>A Simple Table</h2>
+  <table border="1"> <!-- border="1" adds a visible border (usually done in CSS) -->
+    <thead>
+      <!-- <thead> groups the header row(s) -->
+      <tr>                          <!-- <tr> = table row -->
+        <th>Technology</th>         <!-- <th> = table header cell (bold by default) -->
+        <th>Purpose</th>
+        <th>Used In</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- <tbody> groups the data rows -->
+      <tr>
+        <td>HTML</td>               <!-- <td> = table data cell -->
+        <td>Structure</td>
+        <td>All websites</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Styling</td>
+        <td>All websites</td>
+      </tr>
+      <tr>
+        <td>JavaScript</td>
+        <td>Interactivity</td>
+        <td>Most websites</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ===== FORM ===== -->
+  <h2>A Simple Contact Form</h2>
+  <!-- action="" = where the form data is sent. method="post" = how data is sent -->
+  <form action="#" method="post">
+
+    <!-- label links to the input using the "for" attribute matching the input's "id" -->
+    <label for="name">Your Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+    <label for="email">Your Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+    <label for="message">Your Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40" placeholder="Type your message here..."></textarea><br><br>
+
+    <!-- The submit button sends the form -->
+    <button type="submit">Send Message</button>
+
+  </form>
+
+  <!-- ===== SEMANTIC ELEMENTS ===== -->
+  <!-- Semantic elements describe their meaning, not just appearance -->
+  <hr> <!-- Horizontal rule — a dividing line -->
+
+  <footer>
+    <!-- <footer> contains footer information for the page -->
+    <p>Created by Kushal Kadel for CET138 Full Stack Development. Built as a simple HTML practice example.</p>
+  </footer>
+
+</body>
+</html>
